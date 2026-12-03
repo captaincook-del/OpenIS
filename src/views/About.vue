@@ -44,8 +44,8 @@ const tint = (c, p) => `color-mix(in srgb, ${c} ${p}%, white)`
           <dd v-for="(b, j) in s.p" :key="j" class="mt-1.5 md:mt-2 mx-0 leading-normal md:leading-relaxed text-[15px] md:text-base"><RichText :text="b" /></dd>
         </div>
         <div class="p-4 md:p-5 rounded-[14px] bg-brand text-paper flex sm:flex-col items-center sm:items-start justify-between gap-3">
-          <dt class="text-xs md:text-[13px] font-600 uppercase tracking-[0.06em]">{{ t('abt.start') }}</dt>
-          <dd class="m-0"><RouterLink to="/" class="focusable inline-flex items-center gap-2 min-h-11 px-4 whitespace-nowrap rounded-[10px] bg-paper !text-brand font-700 no-underline hover:bg-white">
+          <dt class="text-xs md:text-[13px] font-500">{{ t('abt.start') }}</dt>
+          <dd class="m-0"><RouterLink to="/" class="focusable inline-flex items-center gap-2 min-h-11 px-4 whitespace-nowrap rounded-[10px] bg-paper !text-brand font-600 no-underline hover:bg-white">
             {{ t('abt.cta') }}<Icon name="next" :size="18" :stroke="2.4" /></RouterLink></dd>
         </div>
       </dl>
@@ -63,7 +63,7 @@ const tint = (c, p) => `color-mix(in srgb, ${c} ${p}%, white)`
           <span aria-hidden="true" class="md:hidden shrink-0 self-end mb-1 w-2 rounded-sm" :style="{ height: 14 + i * 7 + 'px', background: l.color }" />
           <span class="flex-1 flex flex-col gap-px md:gap-1">
             <span class="hidden md:block text-xs text-mute">{{ t('pg.level', { n: i + 1 }) }}</span>
-            <span class="font-700 md:text-[17px]">{{ l.name }}</span>
+            <span class="font-600 md:text-[17px]">{{ l.name }}</span>
             <span class="text-[13px] md:text-sm text-mute leading-snug md:min-h-10">{{ l.pitch }}</span>
           </span>
         </li>
@@ -78,7 +78,7 @@ const tint = (c, p) => `color-mix(in srgb, ${c} ${p}%, white)`
       <div class="flex flex-wrap items-center gap-x-10 gap-y-2.5">
         <h2 id="av-h" class="h-sec">{{ roadmapSec.h }}</h2>
         <div class="flex-[1_1_360px] flex items-center gap-3 md:gap-4">
-          <span class="font-display font-800 text-[32px] md:text-[40px] leading-none">{{ coverage.pct }} %</span>
+          <span class="font-display font-600 text-[32px] md:text-[40px] leading-none">{{ coverage.pct }} %</span>
           <span class="flex-1 flex flex-col gap-1.5">
             <span role="progressbar" :aria-label="t('banner.aria')" :aria-valuenow="coverage.pct" aria-valuemin="0" aria-valuemax="100" class="flex h-2 md:h-2.5 rounded-full bg-paper overflow-hidden">
               <span class="bg-brand" :style="{ width: share(all, 'done') }" /><span class="bg-brand/45" :style="{ width: share(all, 'partial') }" />
@@ -91,7 +91,7 @@ const tint = (c, p) => `color-mix(in srgb, ${c} ${p}%, white)`
       <div role="group" :aria-label="t('abt.groups')" class="mt-4 md:mt-6 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2 md:gap-2.5">
         <button v-for="([g, list], i) in coverage.groups" :key="g" type="button" :aria-pressed="i === groupIdx" @click="picked = i"
           :class="['focusable flex flex-col gap-1.5 md:gap-2 min-h-13 px-3 py-2.5 md:p-3.5 rounded-[10px] md:rounded-xl border-2 text-left cursor-pointer', i === groupIdx ? 'border-brand bg-soft' : 'border-rule bg-white hover:border-edge']">
-          <span class="flex justify-between items-baseline gap-2 text-sm md:text-base"><span class="font-700">{{ tg(g) }}</span><span class="tabular-nums">{{ count(list, 'done') }}/{{ list.length }}</span></span>
+          <span class="flex justify-between items-baseline gap-2 text-sm md:text-base"><span class="font-600">{{ tg(g) }}</span><span class="tabular-nums">{{ count(list, 'done') }}/{{ list.length }}</span></span>
           <span aria-hidden="true" class="flex h-[5px] md:h-1.5 rounded-full bg-paper overflow-hidden">
             <span class="bg-brand" :style="{ width: share(list, 'done') }" /><span class="bg-brand/45" :style="{ width: share(list, 'partial') }" />
           </span>

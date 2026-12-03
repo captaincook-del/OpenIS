@@ -124,7 +124,6 @@ bud.kpi.extra: 'Extra cost over {years} years'
 bud.kpi.setup: Setup, then per year
 bud.peryear: '{v}/year'
 bud.compare: The {n} levels compared
-bud.legfree: Free software (level colour)
 bud.tap: Tap a level to see its breakdown.
 bud.showall: Show all {n} domains
 bud.showless: Show the most expensive domains

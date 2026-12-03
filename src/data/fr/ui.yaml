@@ -56,7 +56,7 @@ sp.nopage: Pas encore de fiche pour cette solution
 sp.nopage2: Une fiche s'affiche dès qu'un fichier src/data/fr/solutions/{id}.yaml existe.
 sp.visit: Voir le site du projet
 sp.untranslated: 'Cette fiche n''est pas encore traduite : contenu en français.'
-bud.title: Combien ça coûte, sur {years} ans ?
+bud.title: Combien ça coûte, sur {years} ans ?
 bud.intro: Somme des {n} composants du catalogue pour cette taille, comparée à une pile propriétaire équivalente. Ajouter ou retirer un composant dans domains/ modifie ces chiffres.
 bud.size: Taille
 bud.setup: Mise en place {capex} · {run}/an
@@ -72,7 +72,7 @@ ct.page: Page ou contenu concerné
 ct.optional: (facultatif)
 ct.pageph: Ex. fiche Redis, domaine Réseau, page Budget
 ct.message: Votre message
-ct.msgph: Que faut-il corriger ou discuter, et pourquoi ? Une source aide à traiter la demande.
+ct.msgph: Que faut-il corriger ou discuter, et pourquoi ? Une source aide à traiter la demande.
 ct.name: Nom ou pseudonyme
 ct.email: Courriel pour la réponse
 ct.send: Ouvrir mon courriel
@@ -124,7 +124,6 @@ bud.kpi.extra: 'Surcoût sur {years} ans'
 bud.kpi.setup: Mise en place, puis par an
 bud.peryear: '{v}/an'
 bud.compare: Les {n} niveaux comparés
-bud.legfree: Libre (couleur du niveau)
 bud.tap: Touchez un niveau pour afficher son détail.
 bud.showall: Afficher les {n} domaines
 bud.showless: Afficher les domaines les plus coûteux
@@ -153,8 +152,8 @@ acc.stat.domains: domaines
 acc.stat.solutions: solutions libres
 acc.stat.fiches: fiches détaillées
 acc.stat.levels: niveaux d'exigence
-acc.step1: Quelle est la taille de votre organisation ?
-acc.step2: Quel niveau d'exigence ?
+acc.step1: Quelle est la taille de votre organisation ?
+acc.step2: Quel niveau d'exigence ?
 acc.recap: 'Votre pile : {size} · {level} · {n} composants'
 acc.budget: 'Budget libre sur {years} ans :'
 acc.vsprop: face au propriétaire

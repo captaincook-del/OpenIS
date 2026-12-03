@@ -176,3 +176,9 @@ solutions:
   - { id: django, names: [Django], url: "https://www.djangoproject.com/", license: BSD-3-Clause }
   - { id: symfony, names: [Symfony], url: "https://symfony.com/", license: MIT }
   - { id: alfresco, names: [Alfresco], url: "https://www.alfresco.com", license: LGPL-3.0 }
+  - { id: grist, names: [Grist], url: "https://www.getgrist.com", license: Apache-2.0 }
+  - { id: limesurvey, names: [LimeSurvey], url: "https://www.limesurvey.org", license: GPL-2.0-or-later }
+  - { id: kimai, names: [Kimai], url: "https://www.kimai.org", license: AGPL-3.0 }
+  - { id: pagefind, names: [Pagefind], url: "https://pagefind.app", license: MIT }
+  - { id: meilisearch, names: [Meilisearch], url: "https://www.meilisearch.com", license: MIT }   # édition communautaire ; l'édition Enterprise (sharding) est sous BUSL-1.1
+  - { id: varnish, names: [Varnish], url: "https://varnish-cache.org", license: BSD-2-Clause }

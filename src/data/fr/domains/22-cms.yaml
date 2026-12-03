@@ -1,6 +1,6 @@
 id: cms
 name: Site web et CMS
-status: partial
+status: complete
 intro: Site web, publication et statistiques.
 sizing: {startup: Un site statique., pme: Site éditable par l'équipe., grande: 'Plusieurs sites, contributeurs, workflow.'}
 items:
@@ -16,3 +16,11 @@ items:
   role: Mesure d'audience respectueuse
   cost: { unit: user, price: 10, min: 1000, setup: [50, 1000, 6000], etp: [0.002, 0.02, 0.1], ref: "Piano Analytics / Google Analytics 360" }
   v: [Plausible, Matomo, 'Matomo, données anonymisées', 'Matomo, anonymisation + hébergement redondant', 'Matomo, exemption de consentement CNIL']
+- name: Recherche sur le site
+  role: Trouver une page
+  cost: { unit: site, price: 600, setup: [0, 500, 4000], etp: [0.001, 0.01, 0.05], ref: "Algolia, facturation à l'usage : estimation" }
+  v: [Pagefind, Meilisearch, Meilisearch, 'Meilisearch, instances indépendantes derrière le répartiteur', 'Meilisearch, index hébergé en France']
+- name: Cache et absorption des pics
+  role: Tenir la charge
+  cost: { unit: site, price: 216, setup: [0, 300, 3000], etp: [0.001, 0.005, 0.03], ref: "Cloudflare Pro, 20 $/domaine/mois en annuel", src: "https://www.cloudflare.com/plans/" }
+  v: [Cache du serveur web, Cache du serveur web, Varnish, Varnish sur plusieurs nœuds, 'Varnish, hébergement qualifié']

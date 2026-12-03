@@ -7,8 +7,9 @@ import { state } from './store'
 const SIZE_IDX = { startup: 0, pme: 1, grande: 2 }
 const UNIT = { user: 'users', server: 'servers', core: 'cores', site: 'sites' }
 
+// L'espace fine insécable (U+202F) d'Intl n'existe pas dans les polices du site : on la remplace par une espace insécable
 export const eur = (v) =>
-  new Intl.NumberFormat(state.lang === 'en' ? 'en-GB' : 'fr-FR', { style: 'currency', currency: pricing.currency, maximumFractionDigits: 0 }).format(v)
+  new Intl.NumberFormat(state.lang === 'en' ? 'en-GB' : 'fr-FR', { style: 'currency', currency: pricing.currency, maximumFractionDigits: 0 }).format(v).replace(/\u202f/g, '\u00a0')
 
 // Composants visibles pour la taille choisie, par domaine
 export const visible = computed(() => tabs.map((t) => ({ t, items: (t.items ?? []).filter((i) => !i.sizes || i.sizes.includes(state.sizeId)) })))

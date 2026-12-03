@@ -1,6 +1,6 @@
 id: erp
 name: Comptabilité et ERP
-status: partial
+status: complete
 intro: Gestion commerciale, comptabilité, facturation.
 sizing: {startup: Facturation et comptabilité simples., pme: Gestion commerciale complète., grande: 'Progiciel intégré, plusieurs sociétés.'}
 items:
@@ -16,3 +16,11 @@ items:
   role: Pièces comptables
   cost: { unit: user, price: 3, setup: [50, 500, 3000], etp: [0.002, 0.01, 0.05], ref: "Archivage à valeur probante (option de l'ERP)" }
   v: [Sauvegarde quotidienne, Sauvegarde + archivage PDF/A, Sauvegarde + piste d'audit, Réplication multi-sites, Conservation légale chiffrée]
+- name: Achats et stocks
+  role: Commandes fournisseurs, inventaire
+  cost: { unit: user, price: 0, setup: [200, 3000, 25000], etp: [0.005, 0.03, 0.2], ref: "Modules achats et stocks de l'ERP propriétaire, déjà comptés dans « Gestion et comptabilité »" }
+  v: ['Dolibarr, module stocks', 'Dolibarr, modules achats et stocks', 'Odoo Community, Achats et Inventaire', 'Odoo Community en grappe, Achats et Inventaire', 'Tryton, modules achats et stocks, hébergement qualifié']
+- name: Notes de frais
+  role: Dépenses et justificatifs
+  cost: { unit: user, price: 61, setup: [100, 1000, 8000], etp: [0.002, 0.01, 0.06], ref: "N2F Business, 5,10 € HT/utilisateur/mois en engagement annuel", src: "https://www.n2f.com/fr/tarifs/" }
+  v: ['Dolibarr, module notes de frais', 'Dolibarr, module notes de frais', 'Odoo Community, Dépenses', 'Odoo Community en grappe, Dépenses', 'Odoo Community, Dépenses, hébergement qualifié']

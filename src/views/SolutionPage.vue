@@ -26,7 +26,7 @@ const toc = computed(() => [
 ].filter((x) => x[3]))
 const jump = (id) => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
 const colorOf = (name) => levels.find((l) => l.name === name)?.color
-const h2 = 'm-0 font-display font-700 text-2xl md:text-[28px]'
+const h2 = 'm-0 font-display font-600 text-2xl md:text-[28px]'
 </script>
 
 <template>
@@ -40,7 +40,7 @@ const h2 = 'm-0 font-display font-700 text-2xl md:text-[28px]'
         </nav>
         <div class="md:(mt-4 pb-7 border-b border-line) flex flex-wrap items-end justify-between gap-x-12 gap-y-4">
           <div class="flex-[1_1_560px] min-w-0">
-            <h1 class="m-0 font-display font-800 text-[38px] md:text-[clamp(40px,4.4vw,68px)] leading-none">{{ sol.names[0] }}</h1>
+            <h1 class="m-0 font-display font-600 text-[38px] md:text-[clamp(40px,4.4vw,68px)] leading-none">{{ sol.names[0] }}</h1>
             <div class="md:hidden mt-3"><SolutionBadges :sol="sol" family /></div>
             <p class="mt-3.5 md:mt-4 mb-0 text-[17px] md:text-xl leading-normal max-w-[860px]">{{ d.summary }}</p>
             <p v-if="!d.translated" class="mt-2 mb-0 text-sm text-mute">{{ t('sp.untranslated') }}</p>
@@ -48,7 +48,7 @@ const h2 = 'm-0 font-display font-700 text-2xl md:text-[28px]'
           <div class="w-full md:w-auto flex flex-wrap gap-2.5 items-center">
             <span class="hidden md:inline-flex"><SolutionBadges :sol="sol" family /></span>
             <a :href="sol.url" target="_blank" rel="noopener noreferrer"
-              class="focusable w-full md:w-auto flex items-center justify-center gap-2 min-h-12 md:min-h-11 px-4.5 rounded-[10px] bg-brand !text-paper font-700 no-underline hover:opacity-90">
+              class="focusable w-full md:w-auto flex items-center justify-center gap-2 min-h-12 md:min-h-11 px-4.5 rounded-[10px] bg-brand !text-paper font-600 no-underline hover:opacity-90">
               {{ t('sp.site') }}<Icon name="ext" :size="16" /><span class="sr-only"> {{ t('a11y.newtab') }}</span></a>
           </div>
         </div>
@@ -58,14 +58,14 @@ const h2 = 'm-0 font-display font-700 text-2xl md:text-[28px]'
     <!-- Téléphone : sommaire en pastilles -->
     <nav :aria-label="t('sp.toc')" class="md:hidden flex gap-2 overflow-x-auto px-4 py-3 border-b border-line">
       <button v-for="([id, , short], i) in toc" :key="id" type="button" @click="jump(id)"
-        :class="['focusable shrink-0 min-h-10 px-3.5 rounded-full text-sm cursor-pointer', i === 0 ? 'bg-brand text-paper font-700' : 'border border-edge bg-white']">{{ t(short) }}</button>
+        :class="['focusable shrink-0 min-h-10 px-3.5 rounded-full text-sm cursor-pointer', i === 0 ? 'bg-brand text-paper font-600' : 'border border-edge bg-white']">{{ t(short) }}</button>
     </nav>
 
     <div class="wrap pt-2 md:pt-8 pb-4 md:pb-16 flex flex-wrap gap-10 items-start">
       <nav :aria-label="t('sp.toc')" class="hidden lg:flex flex-[1_1_200px] max-w-[220px] flex-col gap-0.5 text-[15px] sticky top-4">
         <p class="eyebrow mt-0 mb-2">{{ t('sp.tocshort') }}</p>
         <button v-for="([id, label], i) in toc" :key="id" type="button" @click="jump(id)"
-          :class="['focusable text-left px-3 py-2 border-l-3 rounded-r-lg cursor-pointer hover:bg-white', i === 0 ? 'border-brand bg-white font-700' : 'border-transparent']">{{ t(label) }}</button>
+          :class="['focusable text-left px-3 py-2 border-l-3 rounded-r-lg cursor-pointer hover:bg-white', i === 0 ? 'border-brand bg-white font-600' : 'border-transparent']">{{ t(label) }}</button>
       </nav>
 
       <article class="flex-[999_1_560px] min-w-0 max-w-[920px]">
@@ -112,7 +112,7 @@ const h2 = 'm-0 font-display font-700 text-2xl md:text-[28px]'
 
       <aside :aria-label="t('sp.used')" class="flex-[1_1_300px] lg:max-w-[360px] w-full flex flex-col gap-4">
         <section v-if="uses.length" id="use" class="p-4 md:p-5 card">
-          <h2 class="m-0 text-base md:text-[15px] font-700">{{ t('sp.used') }}</h2>
+          <h2 class="m-0 text-base md:text-[15px] font-600">{{ t('sp.used') }}</h2>
           <div v-for="u in uses" :key="u.domain.id + u.item" class="mt-3.5 pt-3.5 border-t border-rule">
             <p class="m-0 font-600">{{ u.domain.name }} · {{ u.item }}</p>
             <div class="mt-2.5 flex flex-wrap gap-1.5">
@@ -123,7 +123,7 @@ const h2 = 'm-0 font-display font-700 text-2xl md:text-[28px]'
         </section>
         <div class="p-4 md:p-5 rounded-[14px] bg-brandsoft text-sm leading-normal">
           <p class="m-0">{{ pages.disclaimer }}</p>
-          <RouterLink to="/contact" class="mt-2.5 inline-block font-700 underline focusable">{{ t('sp.report') }}</RouterLink>
+          <RouterLink to="/contact" class="mt-2.5 inline-block font-600 underline focusable">{{ t('sp.report') }}</RouterLink>
         </div>
       </aside>
     </div>

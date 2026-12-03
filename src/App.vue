@@ -18,7 +18,7 @@ const isActive = (to) => route.path.startsWith(to)
   <div class="min-h-screen bg-paper text-ink font-sans flex flex-col pb-[72px] md:pb-0">
     <header class="bg-brand text-paper">
       <div class="wrap min-h-[68px] py-3 md:py-0 flex flex-wrap items-center gap-x-10 gap-y-2">
-        <RouterLink to="/" :aria-current="route.path === '/' ? 'page' : null" :aria-label="t('nav.home')" :class="ring + ' rounded-sm font-display font-800 text-xl md:text-[22px] text-paper no-underline'">Mon SI Libre</RouterLink>
+        <RouterLink to="/" :aria-current="route.path === '/' ? 'page' : null" :aria-label="t('nav.home')" :class="ring + ' rounded-sm font-display font-600 text-xl md:text-[22px] text-paper no-underline'">Mon SI Libre</RouterLink>
 
         <nav :aria-label="t('nav.aria')" class="hidden md:flex flex-wrap gap-1 flex-auto">
           <RouterLink v-for="[to, key] in nav" :key="to" v-slot="{ href, navigate }" :to="to" custom>
@@ -40,7 +40,7 @@ const isActive = (to) => route.path.startsWith(to)
         <div class="ml-auto md:ml-0 flex items-center gap-4">
           <div class="flex gap-0.5 p-[3px] rounded-lg border border-paper/35" role="group" :aria-label="t('lang.label')">
             <button v-for="l in LANGS" :key="l" type="button" :lang="l" :aria-pressed="state.lang === l" :title="LANG_NAMES[l]"
-              :class="[ring, 'min-w-11 min-h-9 md:min-h-0 md:min-w-0 px-2.5 py-1 rounded-md text-[13px] uppercase cursor-pointer', state.lang === l ? '!bg-paper !text-brand font-700' : 'text-paper hover:bg-paper/10']"
+              :class="[ring, 'min-w-11 min-h-9 md:min-h-0 md:min-w-0 px-2.5 py-1 rounded-md text-[13px] uppercase cursor-pointer', state.lang === l ? '!bg-paper !text-brand font-600' : 'text-paper hover:bg-paper/10']"
               @click="setLang(l)">{{ l }}<span class="sr-only"> ({{ LANG_NAMES[l] }})</span></button>
           </div>
           <a v-if="repoUrl" :href="repoUrl" target="_blank" rel="noopener noreferrer" :class="ring + ' hidden md:flex rounded-sm text-paper'" :aria-label="t('gh.label')" :title="t('footer.source')">
@@ -68,7 +68,7 @@ const isActive = (to) => route.path.startsWith(to)
     <nav :aria-label="t('nav.aria')" class="md:hidden fixed inset-x-0 bottom-0 z-20 h-[72px] px-1 pt-1.5 pb-2.5 bg-white border-t border-line grid grid-cols-5">
       <RouterLink v-for="[to, key, icon] in nav" :key="to" v-slot="{ href, navigate }" :to="to" custom>
         <a :href="href" :aria-current="isActive(to) ? 'page' : null" @click="navigate"
-          :class="['focusable flex flex-col items-center justify-center gap-[3px] text-[11px] no-underline rounded-lg', isActive(to) ? 'font-700 text-brand' : 'text-mute']">
+          :class="['focusable flex flex-col items-center justify-center gap-[3px] text-[11px] no-underline rounded-lg', isActive(to) ? 'font-600 text-brand' : 'text-mute']">
           <span :class="['flex px-3.5 py-[3px] rounded-full', isActive(to) ? 'bg-brandsoft' : '']"><Icon :name="icon" :size="22" /></span>{{ t(key) }}
         </a>
       </RouterLink>

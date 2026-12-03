@@ -43,9 +43,9 @@ function blocks(s) {
         <section v-for="(s, i) in page.sections" :id="'sec-' + i" :key="s.h"
           class="py-5 md:py-8 grid md:grid-cols-[240px_minmax(0,1fr)] gap-x-8 gap-y-2.5">
           <div>
-            <h2 class="m-0 font-display font-700 text-xl md:text-[22px]">{{ s.h }}</h2>
+            <h2 class="m-0 font-display font-600 text-xl md:text-[22px]">{{ s.h }}</h2>
             <RouterLink v-if="s.contact" to="/contact"
-              class="focusable hidden md:inline-flex mt-3.5 items-center gap-2 min-h-11 px-4 rounded-[10px] bg-brand !text-paper font-700 no-underline hover:opacity-92">
+              class="focusable hidden md:inline-flex mt-3.5 items-center gap-2 min-h-11 px-4 rounded-[10px] bg-brand !text-paper font-600 no-underline hover:opacity-92">
               {{ t('pg.contact') }}<Icon name="next" :size="18" :stroke="2.4" /></RouterLink>
           </div>
 
@@ -68,7 +68,7 @@ function blocks(s) {
               </blockquote>
               <!-- Téléphone : le bouton suit le premier paragraphe (sur ordinateur, il est sous le titre) -->
               <RouterLink v-if="s.contact && j === 0" to="/contact"
-                class="focusable md:hidden flex items-center justify-center gap-2 h-12 rounded-xl bg-brand !text-paper font-700 no-underline">
+                class="focusable md:hidden flex items-center justify-center gap-2 h-12 rounded-xl bg-brand !text-paper font-600 no-underline">
                 {{ t('pg.contact') }}<Icon name="next" :size="18" :stroke="2.4" /></RouterLink>
             </template>
           </div>

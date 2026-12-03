@@ -24,7 +24,7 @@ const firsts = computed(() => {
 const letters = ['#', ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ']
 // Routeur en mode hash : on fait défiler la page plutôt que d'utiliser une ancre
 const jump = (l) => document.getElementById('s-' + firsts.value.get(l))?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-const pillOn = 'border-brand bg-brandsoft font-700'
+const pillOn = 'border-brand bg-brandsoft font-600'
 </script>
 
 <template>
@@ -65,10 +65,10 @@ const pillOn = 'border-brand bg-brandsoft font-700'
       <li v-for="s in list" :id="'s-' + s.id" :key="s.id"
         class="border-b border-rule last:border-b-0 md:(border md:border-line md:last:border-b md:rounded-xl md:bg-white) flex md:flex-col gap-3 min-h-[60px] md:min-h-[92px] px-3.5 py-2 md:px-4.5 md:py-4 items-center md:items-stretch">
         <div class="flex-1 min-w-0 flex flex-col md:flex-row md:items-start md:justify-between gap-1 md:gap-2.5">
-          <RouterLink v-if="hasDetail(s)" :to="`/solutions/${s.id}`" class="font-700 text-base md:text-[17px] underline-offset-4 md:underline focusable">{{ s.names[0] }}<span class="sr-only"> {{ t('sol.srfiche') }}</span></RouterLink>
-          <a v-else :href="s.url" target="_blank" rel="noopener noreferrer" class="font-700 text-base md:text-[17px] underline-offset-4 md:underline focusable">{{ s.names[0] }}<span class="sr-only"> {{ t('a11y.site') }}</span></a>
-          <span class="flex items-center gap-1.5 md:hidden"><SolutionBadges :sol="s" /><span v-if="hasDetail(s)" class="px-[7px] py-px rounded-md bg-brandsoft text-xs font-700">{{ t('sol.tag') }}</span></span>
-          <span v-if="hasDetail(s)" class="hidden md:inline shrink-0 px-2 py-0.5 rounded-md bg-brandsoft text-xs font-700">{{ t('sol.tag') }}</span>
+          <RouterLink v-if="hasDetail(s)" :to="`/solutions/${s.id}`" class="font-600 text-base md:text-[17px] underline-offset-4 md:underline focusable">{{ s.names[0] }}<span class="sr-only"> {{ t('sol.srfiche') }}</span></RouterLink>
+          <a v-else :href="s.url" target="_blank" rel="noopener noreferrer" class="font-600 text-base md:text-[17px] underline-offset-4 md:underline focusable">{{ s.names[0] }}<span class="sr-only"> {{ t('a11y.site') }}</span></a>
+          <span class="flex items-center gap-1.5 md:hidden"><SolutionBadges :sol="s" /><span v-if="hasDetail(s)" class="px-[7px] py-px rounded-md bg-brandsoft text-xs font-600">{{ t('sol.tag') }}</span></span>
+          <span v-if="hasDetail(s)" class="hidden md:inline shrink-0 px-2 py-0.5 rounded-md bg-brandsoft text-xs font-600">{{ t('sol.tag') }}</span>
           <span v-else class="hidden md:flex shrink-0 items-center gap-1 text-xs text-mute">{{ t('sol.site') }}<Icon name="ext" :size="14" /></span>
         </div>
         <div class="hidden md:flex"><SolutionBadges :sol="s" /></div>

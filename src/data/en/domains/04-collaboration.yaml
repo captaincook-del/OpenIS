@@ -14,3 +14,9 @@ items:
 - name: Video conferencing
   role: Online meetings
   v: [Jitsi, Jitsi, La Suite Visio (LiveKit), Multi-node LiveKit, LiveKit on sovereign infrastructure]
+- name: Shared spreadsheets and databases
+  role: Lists, tracking, small databases
+  v: [Grist, Grist, Grist + Keycloak SSO, 'Grist, several workers and object storage', 'Grist, instance hosted in France']
+- name: Forms and surveys
+  role: Questionnaires, registrations
+  v: [Nextcloud Forms, LimeSurvey, LimeSurvey + Keycloak SSO, 'LimeSurvey, replicated database', 'LimeSurvey, encrypted responses, hosted in France']

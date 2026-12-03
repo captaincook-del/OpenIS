@@ -6,10 +6,13 @@ sizing: {startup: Quelques graphiques dans un tableur., pme: Tableaux de bord pa
 items:
 - name: Tableaux de bord
   role: Voir les chiffres
+  cost: { unit: user, price: 145, setup: [300, 4000, 30000], etp: [0.01, 0.1, 0.5], ref: "Power BI Pro, 12,10 € HT/utilisateur/mois en annuel (non inclus dans Microsoft 365 E3)", src: "https://www.microsoft.com/en-ie/power-platform/products/power-bi/pricing" }
   v: [Metabase, Metabase, Apache Superset, Apache Superset en grappe, 'Apache Superset, accès par ligne']
 - name: Entrepôt de données
   role: Stocker pour analyser
+  cost: { unit: flat, price: 20000, from: entreprise, setup: [200, 3000, 30000], etp: [0.005, 0.05, 0.4], ref: "Snowflake ou Azure Synapse, facturation à l'usage : estimation" }
   v: [DuckDB, PostgreSQL, ClickHouse, ClickHouse en grappe, 'ClickHouse chiffré, hébergement qualifié']
 - name: Pipelines
   role: Alimenter l'entrepôt
+  cost: { unit: flat, price: 12000, from: standard, setup: [200, 3000, 25000], etp: [0.005, 0.05, 0.4], ref: "Fivetran, facturation à l'usage : estimation" }
   v: [Scripts planifiés, dbt Core, Apache Airflow, Apache Airflow en grappe, 'Apache Airflow, accès aux données journalisés']

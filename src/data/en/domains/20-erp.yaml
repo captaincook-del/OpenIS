@@ -11,3 +11,9 @@ items:
 - name: Backup and traceability
   role: Accounting records
   v: [Daily backup, Backup + PDF/A archiving, Backup + audit trail, Multi-site replication, Encrypted legal retention]
+- name: Purchasing and stock
+  role: Supplier orders, inventory
+  v: ['Dolibarr, stock module', 'Dolibarr, purchasing and stock modules', 'Odoo Community, Purchase and Inventory', 'Odoo Community cluster, Purchase and Inventory', 'Tryton, purchasing and stock modules, qualified hosting']
+- name: Expense reports
+  role: Expenses and receipts
+  v: ['Dolibarr, expense report module', 'Dolibarr, expense report module', 'Odoo Community, Expenses', 'Odoo Community cluster, Expenses', 'Odoo Community, Expenses, qualified hosting']

@@ -35,7 +35,7 @@ const opt = 'font-400 text-sm text-mute'
       <fieldset class="md:col-span-2">
         <legend class="font-600 mb-2.5">{{ t('ct.topic') }}</legend>
         <div class="grid gap-2 sm:grid-cols-2">
-          <label v-for="(x, i) in c.topics" :key="i" :class="['radio-card items-center gap-2 min-h-12 px-3.5 py-2 bg-white', f.topic === i ? 'border-brand !bg-brandsoft font-700' : 'border-line']">
+          <label v-for="(x, i) in c.topics" :key="i" :class="['radio-card items-center gap-2 min-h-12 px-3.5 py-2 bg-white', f.topic === i ? 'border-brand !bg-brandsoft font-600' : 'border-line']">
             <input v-model="f.topic" type="radio" name="topic" :value="i" class="sr-only" />
             <Icon v-if="f.topic === i" name="check" :size="16" :stroke="3" />{{ x }}</label>
         </div>
@@ -53,7 +53,7 @@ const opt = 'font-400 text-sm text-mute'
         <input v-model="f.email" type="email" inputmode="email" required autocomplete="email" class="field min-h-[52px] md:min-h-12" /></label>
       <div class="md:col-span-2 flex flex-col-reverse md:flex-row flex-wrap md:items-center justify-between gap-3">
         <p class="m-0 text-[13px] md:text-sm text-mute">{{ t('ct.opens') }}</p>
-        <button class="focusable min-h-[52px] md:min-h-12 px-6 rounded-xl md:rounded-[10px] bg-brand text-paper font-700 cursor-pointer hover:opacity-90">{{ t('ct.send') }}</button>
+        <button class="focusable min-h-[52px] md:min-h-12 px-6 rounded-xl md:rounded-[10px] bg-brand text-paper font-600 cursor-pointer hover:opacity-90">{{ t('ct.send') }}</button>
       </div>
       <p class="md:hidden m-0 text-[13px] text-mute leading-normal">{{ t('ct.legal1') }} <RouterLink to="/mentions-legales" class="underline focusable">{{ t('ct.legal2') }}</RouterLink> {{ t('ct.legal3') }}</p>
     </form>

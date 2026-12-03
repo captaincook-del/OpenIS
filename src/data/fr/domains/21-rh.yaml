@@ -1,6 +1,6 @@
 id: rh
 name: Ressources humaines et paie
-status: partial
+status: complete
 intro: Dossiers du personnel, congés, paie.
 sizing: {startup: Tableur protégé., pme: Outil RH de base et congés., grande: RH intégré à l'annuaire et au SSO.}
 items:
@@ -16,3 +16,12 @@ items:
   role: Bulletins et déclarations
   cost: { unit: flat, price: 0, setup: [0, 0, 0], etp: [0, 0, 0], ref: "Prestataire de paie identique" }
   v: [Prestataire de paie externe, Prestataire de paie externe, Prestataire + export vers l'ERP, Prestataire + connexion SSO, Prestataire hébergeant en France]
+- name: Temps et activités
+  role: Feuilles de temps par projet
+  cost: { unit: user, price: 97, setup: [100, 1000, 8000], etp: [0.003, 0.02, 0.1], ref: "Toggl Track Starter, 9 $/utilisateur/mois en annuel", src: "https://toggl.com/track/pricing/" }
+  v: [Kimai, Kimai, Kimai + SSO Keycloak, 'Kimai, base de données répliquée', 'Kimai, hébergement qualifié']
+- name: Recrutement
+  role: Offres et candidatures
+  sizes: [pme, grande]
+  cost: { unit: flat, price: 4000, from: standard, setup: [0, 500, 4000], etp: [0.002, 0.01, 0.05], ref: "Logiciel de recrutement (ATS) du marché, prix sur devis : estimation" }
+  v: ['Tableur et boîte de candidatures', 'OrangeHRM, module recrutement', 'OrangeHRM, recrutement + SSO Keycloak', 'OrangeHRM en grappe, recrutement', 'OrangeHRM, données des candidats cloisonnées']

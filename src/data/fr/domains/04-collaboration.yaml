@@ -1,6 +1,6 @@
 id: collaboration
 name: Collaboration
-status: partial
+status: complete
 intro: Les outils de travail au quotidien, façon La Suite.
 sizing: {startup: 'Fichiers, chat et visio dans une seule instance.', pme: 'Services séparés, quotas, sauvegardes dédiées.', grande: 'Instances par direction, montée en charge horizontale.'}
 items:
@@ -20,3 +20,11 @@ items:
   role: Réunions en ligne
   cost: { unit: user, price: 0, setup: [200, 2000, 12000], etp: [0.01, 0.05, 0.25], ref: "Réunions incluses dans Microsoft Teams", src: "https://consultevo.com/?p=42219" }
   v: [Jitsi, Jitsi, La Suite Visio (LiveKit), LiveKit multi-nœuds, LiveKit sur infrastructure souveraine]
+- name: Tableurs et bases partagées
+  role: Listes, suivis, petites bases de données
+  cost: { unit: user, price: 0, setup: [100, 1000, 8000], etp: [0.005, 0.03, 0.2], ref: "Microsoft Lists et Excel en ligne, inclus dans Microsoft 365 E3 (déjà compté)" }
+  v: [Grist, Grist, Grist + SSO Keycloak, 'Grist, plusieurs workers et stockage objet', 'Grist, instance hébergée en France']
+- name: Formulaires et sondages
+  role: Questionnaires, inscriptions
+  cost: { unit: user, price: 0, setup: [50, 500, 4000], etp: [0.002, 0.01, 0.06], ref: "Microsoft Forms, inclus dans Microsoft 365 E3 (déjà compté)" }
+  v: [Nextcloud Forms, LimeSurvey, LimeSurvey + SSO Keycloak, 'LimeSurvey, base de données répliquée', 'LimeSurvey, réponses chiffrées, hébergement en France']

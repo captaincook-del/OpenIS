@@ -11,3 +11,9 @@ items:
 - name: Statistics
   role: Privacy-friendly audience measurement
   v: [Plausible, Matomo, 'Matomo, anonymised data', 'Matomo, anonymisation + redundant hosting', 'Matomo, CNIL consent exemption']
+- name: Site search
+  role: Finding a page
+  v: [Pagefind, Meilisearch, Meilisearch, 'Meilisearch, independent instances behind the load balancer', 'Meilisearch, index hosted in France']
+- name: Caching and traffic peaks
+  role: Handling the load
+  v: [Web server cache, Web server cache, Varnish, Varnish on several nodes, 'Varnish, qualified hosting']

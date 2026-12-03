@@ -28,7 +28,7 @@ domains:
   - { id: cms, name: Site web et CMS, group: Applications métier, status: done }
   - { id: ged, name: Gestion documentaire, group: Applications métier, status: done }
   - { id: signature, name: Signature électronique, group: Applications métier, status: done }
-  - { id: bi, name: Analyse de données, group: Applications métier, status: plan }
+  - { id: bi, name: Analyse de données, group: Applications métier, status: done }
   - { id: archivage, name: Archivage légal, group: Applications métier, status: done }
   - { id: cartographie, name: Cartographie du SI, group: Gouvernance, status: done }
   - { id: formation, name: Formation et accompagnement, group: Gouvernance, status: done }

@@ -11,3 +11,9 @@ items:
 - name: Payroll
   role: Payslips and filings
   v: [External payroll provider, External payroll provider, Provider + export to the ERP, Provider + SSO connection, Provider hosting in France]
+- name: Time and activities
+  role: Timesheets per project
+  v: [Kimai, Kimai, Kimai + Keycloak SSO, 'Kimai, replicated database', 'Kimai, qualified hosting']
+- name: Recruitment
+  role: Job offers and applications
+  v: ['Spreadsheet and applications mailbox', 'OrangeHRM, recruitment module', 'OrangeHRM, recruitment + Keycloak SSO', 'OrangeHRM cluster, recruitment', 'OrangeHRM, candidate data compartmentalised']
